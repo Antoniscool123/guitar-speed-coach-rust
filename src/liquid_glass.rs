@@ -220,7 +220,7 @@ pub fn glass_button(
     size: Vec2,
 ) -> Response {
     let (rect, response) = ui.allocate_exact_size(size, Sense::click());
-    let target_scale = if response.is_pointer_down_being_used() {
+    let target_scale = if response.is_pointer_button_down_on() {
         0.96
     } else {
         1.0

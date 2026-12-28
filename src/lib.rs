@@ -7,7 +7,6 @@ pub mod models;
 pub mod storage;
 pub mod theme;
 pub mod tuner;
-pub mod ui;
 
 pub use app::GuitarCoachApp;
 

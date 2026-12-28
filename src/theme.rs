@@ -1,4 +1,4 @@
-use egui::{Color32, Context, CornerRadius, FontId, Frame, Margin, Pos2, Rect, Rounding, Sense, Stroke, Ui, Vec2};
+use egui::{Color32, Context, FontId, Frame, Margin, Pos2, Rect, Rounding, Sense, Stroke, Ui, Vec2};
 
 /// Minimalistisk Liquid Glass & iOS 27 farvepalette
 pub struct GlassPalette;

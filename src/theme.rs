@@ -21,34 +21,6 @@ impl GlassPalette {
 
 pub fn apply_glass_theme(ctx: &Context) {
     let mut visuals = egui::Visuals::dark();
-    visuals
-
-cd ~/guitar-speed-coach-rust
-
-cat << 'EOF' > src/theme.rs
-use egui::{Color32, Context, FontId, Frame, Margin, Pos2, Rect, Rounding, Sense, Stroke, Ui, Vec2};
-
-/// Rent, moderne mørkt design med korrekt premultiplied alpha i konstanter
-pub struct GlassPalette;
-
-impl GlassPalette {
-    pub const BG_DEEP: Color32 = Color32::from_rgb(10, 12, 16);
-    pub const GLASS_FILL: Color32 = Color32::from_rgb(20, 24, 32);
-    pub const GLASS_FILL_SOFT: Color32 = Color32::from_rgba_premultiplied(12, 12, 12, 12);
-    pub const GLASS_BORDER: Color32 = Color32::from_rgba_premultiplied(26, 26, 26, 26);
-    pub const GLASS_BORDER_BRIGHT: Color32 = Color32::from_rgba_premultiplied(58, 58, 58, 58);
-    pub const ACCENT_GREEN: Color32 = Color32::from_rgb(52, 211, 153);
-    pub const ACCENT_GREEN_SOFT: Color32 = Color32::from_rgba_premultiplied(8, 31, 23, 38);
-    pub const ACCENT_CYAN: Color32 = Color32::from_rgb(56, 189, 248);
-    pub const ACCENT_YELLOW: Color32 = Color32::from_rgb(250, 204, 21);
-    pub const ACCENT_RED: Color32 = Color32::from_rgb(248, 113, 113);
-    pub const TEXT_PRIMARY: Color32 = Color32::from_rgb(243, 244, 246);
-    pub const TEXT_SECONDARY: Color32 = Color32::from_rgb(156, 163, 175);
-    pub const TEXT_MUTED: Color32 = Color32::from_rgb(107, 114, 128);
-}
-
-pub fn apply_glass_theme(ctx: &Context) {
-    let mut visuals = egui::Visuals::dark();
     visuals.window_fill = GlassPalette::BG_DEEP;
     visuals.panel_fill = Color32::TRANSPARENT;
     visuals.faint_bg_color = GlassPalette::GLASS_FILL_SOFT;

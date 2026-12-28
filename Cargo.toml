@@ -1,0 +1,46 @@
+[package]
+name = "guitar_speed_coach"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+name = "guitar_speed_coach"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "guitar-speed-coach"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.29", default-features = true, features = ["glow"] }
+egui = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+cpal = "0.15"
+chrono = { version = "0.4", features = ["serde"] }
+directories = "5.0"
+
+[target.'cfg(target_os = "android")'.dependencies]
+winit = { version = "0.30", features = ["android-native-activity"] }
+android_logger = "0.14"
+
+[package.metadata.android]
+package = "dk.guitarcoach.rust"
+apk_name = "GuitarSpeedCoachRust"
+assets = "assets"
+target_sdk_version = 34
+min_sdk_version = 24
+label = "Guitar Speed Coach"
+
+[[package.metadata.android.uses_permission]]
+name = "android.permission.RECORD_AUDIO"
+
+[[package.metadata.android.uses_permission]]
+name = "android.permission.MODIFY_AUDIO_SETTINGS"
+
+[[package.metadata.android.uses_permission]]
+name = "android.permission.INTERNET"
+
+[package.metadata.android.application]
+label = "Guitar Speed Coach"
+debuggable = true

@@ -27,7 +27,6 @@ android_logger = "0.14"
 [package.metadata.android]
 package = "dk.guitarcoach.rust"
 apk_name = "GuitarSpeedCoachRust"
-assets = "assets"
 target_sdk_version = 34
 min_sdk_version = 24
 label = "Guitar Speed Coach"
